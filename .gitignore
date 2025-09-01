@@ -1,0 +1,17 @@
+# OS/Editor
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Data (raw and bulky)
+data/raw/
+archive/
+
+# Outputs (exclude heavy/unbalanced; keep balanced artifacts except the huge blocks file)
+outputs/
+outputs_balanced/optimal_cd_blocks.geojson
+
